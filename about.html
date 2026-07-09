@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <title>Portfolio</title>
+</head>
+<body class="about-body">
+  <header class="about-header">
+    <h1>About Me</h1>
+    <p class="subtitle">Here you can learn some things about me.</p>
+  </header>
+<nav class="navbar">
+    <a href="index.html" class="nav-item">
+        <i class="ti ti-home"></i>
+        <span>Home</span>
+    </a>
+    <a href="skills.html" class="nav-item">
+        <i class="ti ti-bolt"></i>
+        <span>Skills</span>
+    </a>
+    <a href="about.html" class="nav-item active">
+        <i class="ti ti-user"></i>
+        <span>About me</span>
+    </a>
+    <a href="contact.html" class="nav-item">
+        <i class="ti ti-mail"></i>
+        <span>Contact</span>
+    </a>
+    <a href="https://github.com/RaulSzilaghi?tab=repositories" class="nav-item" target="_blank">
+        <i class="ti ti-brand-github"></i>
+        <span>GitHub</span>
+    </a>
+    <a href="https://www.linkedin.com/in/raul-szilaghi-942a18411/" class="nav-item" target="_blank">
+        <i class="ti ti-brand-linkedin"></i>
+        <span>LinkedIn</span>
+    </a>
+</nav>
+<div class="about-section">
+  
+  <div class="timeline-container">
+    <div class="timeline-road">
+      <div class="timeline-progress" id="progressLine"></div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>2008-2016 - Childhood in Romania </h3>
+        <p>I was born in Alba Iulia, Romania. My childhood was spent in a small town called Aiud, where I was surrounded by nature and a supporting family.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>2016-2021 - My new home</h3>
+        <p>In this year my family decided to move to Birr in Switzerland for a better future. At the beginning, it was challenging, but I adapted quickly through the support of my family and new made friends.</p>
+        <p>The first years in primary school were exciting and I learned a lot. My German got better with every year and I learned the traditions and culture of Switzerland.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>2021-2024 - Future directions</h3>
+        <p>In this period of time, I attended the Bezirksschule in Windisch. Through this time, I discovered my passion towards informatics, which led to my choice of studying at IMS in Baden.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>2024-today - Transition into professional life</h3>
+        <p>I am currently pursuing my studies at IMS in Baden, where I am gaining the skills and knowledge necessary for a successful career in the field of informatics.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="hobbies-section">
+    <h2>My Hobbies</h2>
+    <div class="hobby-stage">
+      <button class="hobby-btn" id="hobby-prev">&#8592;</button>
+      <div class="hobby-center">
+        <canvas id="hobby-canvas"></canvas>
+        <div class="hobby-label" id="hobby-lbl">Basketball</div>
+        <div class="hobby-sub" id="hobby-sub">Sports and movement</div>
+        <div class="dot-row" id="hobby-dots"></div>
+      </div>
+      <button class="hobby-btn" id="hobby-next">&#8594;</button>
+    </div>
+  </section>
+</div>
+
+</body>
+</html>
